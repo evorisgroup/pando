@@ -15,8 +15,9 @@ Sealed on your own devices before anything leaves them. No company in the middle
 
 - **Linux:** make it runnable (`chmod +x PANDO.AppImage`, or Properties → Allow executing), then open it.
   The first time, your computer asks for your password once, to run PANDO™'s window in its secure sandbox.
-- **Mac:** the app isn't signed yet: the first time, right-click it and choose Open.
-- PANDO™ updates itself after that. Every update is signed by Evoris Group Inc.; anything else is refused.
+- **Mac** (early): the app isn't signed yet, so the first time right-click it and choose Open. It opens in a Chrome, Edge or Brave app window if you have one, otherwise in your browser.
+- **Windows:** PANDO™ starts with Windows, quietly in the tray, so your groups stay up to date (you can turn that off in its Settings → Devices).
+- PANDO™ updates itself after that, from your groups' hosts or from this page. Every update is signed by Evoris Group Inc.; anything else is refused.
 
 More at [evorisai.com/pando](https://evorisai.com/pando).
 
