@@ -7,10 +7,10 @@ Sealed on your own devices before anything leaves them. No company in the middle
 
 | | |
 |---|---|
-| **Windows** | [PANDO-Setup.exe](https://github.com/evorisgroup/pando/releases/latest/download/PANDO-Setup.exe) |
-| **Linux** (any distribution) | [PANDO.AppImage](https://github.com/evorisgroup/pando/releases/latest/download/PANDO.AppImage) |
-| **Mac** (Apple silicon) | [PANDO-Mac-AppleSilicon.zip](https://github.com/evorisgroup/pando/releases/latest/download/PANDO-Mac-AppleSilicon.zip) |
-| **Mac** (Intel) | [PANDO-Mac-Intel.zip](https://github.com/evorisgroup/pando/releases/latest/download/PANDO-Mac-Intel.zip) |
+| **Windows** | [PANDO-Setup.exe](https://github.com/evorisgroup/pando/releases/download/installer/PANDO-Setup.exe) |
+| **Linux** (any distribution) | [PANDO.AppImage](https://github.com/evorisgroup/pando/releases/download/installer/PANDO.AppImage) |
+| **Mac** (Apple silicon) | [PANDO-Mac-AppleSilicon.zip](https://github.com/evorisgroup/pando/releases/download/installer/PANDO-Mac-AppleSilicon.zip) |
+| **Mac** (Intel) | [PANDO-Mac-Intel.zip](https://github.com/evorisgroup/pando/releases/download/installer/PANDO-Mac-Intel.zip) |
 | **Server host** (Linux, no account, no keys) | [pando-linux-amd64](https://github.com/evorisgroup/pando/releases/latest/download/pando-linux-amd64) |
 
 - **Linux:** make it runnable (`chmod +x PANDO.AppImage`, or Properties → Allow executing), then open it.
